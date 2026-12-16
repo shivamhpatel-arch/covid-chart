@@ -20,6 +20,7 @@
 
       // getElementById() is another option but it only selects by id
       // getElementById() returns an HTML collection that will change as the DoM changes
+      const averagesEl = document.getElementById("averages");
 
       const data = await fetch('covid19.json') // fetch data
         .then(data => data.json())
