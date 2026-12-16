@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COVID-19 Data</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" 
+            integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link href="covid19.css" rel="stylesheet">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" 
+            integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.1/dist/chart.umd.min.js"></script>
+    <script src="covid19.js" defer></script>
+</head>
+
+<body>
+    <div class="container w-25 covid-table">
+        <table class="table table-hover table-sm table-light">
+            <thead class="table-dark">
+              <tr>
+                <th class = "state" scope="col">State</th>
+                <th class = "positives" scope="col">COVID-19 Positive Cases (6/13/20)</th>
+                <th class = "hospitalized" scope="col">Currently Hospitalized (6/13/20)</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+    </div>
+    <br>
+    <div class="container-sm">
+        <section class="chartJS-sample">
+            <div class="container d-flex overflow-hidden bg-light rounded-4" id="chart-wrapper">
+                <canvas id="lineChart"></canvas>
+            </div>
+        </section>
+   </div>
+</body>
+</html>
